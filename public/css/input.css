@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@source "./app/";
+
+@theme {
+  --color-primary: oklch(52.7% 0.154 150.069) ;
+  --color-black-rgba: rgba(0, 0, 0, .6);
+}
+
+.aktif, .disetujui, .lunas {
+  @apply bg-teal-100 text-teal-800;
+}
+
+.alumni, .diajukan {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.keluar, .ditolak, .belumlunas {
+  @apply bg-red-100 text-red-800;
+}
+
+.selesai {
+  @apply bg-gray-100 text-gray-800;
+}
+
